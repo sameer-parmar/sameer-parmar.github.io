@@ -309,6 +309,7 @@ h2 em {
 .portrait-card::after {
   content: "";
   position: absolute;
+  z-index: 1;
   width: 260px;
   height: 260px;
   border: 1px solid rgba(255, 255, 255, 0.1);
@@ -338,17 +339,15 @@ h2 em {
   color: #b6b7b0;
 }
 
-.monogram {
+.portrait-image {
   position: relative;
-  z-index: 1;
-  font-family: var(--font-heading);
-  font-size: 95px;
-  letter-spacing: -12px;
-  font-weight: 700;
-}
-
-.monogram span {
-  color: var(--accent);
+  z-index: 0;
+  width: calc(100% + 50px);
+  height: 270px;
+  margin: -25px;
+  object-fit: cover;
+  object-position: center 64%;
+  filter: brightness(0.72);
 }
 
 .portrait-bottom {
@@ -1236,8 +1235,8 @@ h2 em {
     min-height: 300px;
   }
 
-  .monogram {
-    font-size: 75px;
+  .portrait-image {
+    height: 210px;
   }
 
   .hero-meta {
